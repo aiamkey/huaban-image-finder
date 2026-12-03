@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 抓取产物
+huaban-downloads/
+design-refs/
+refs/
+huaban-images/
+huaban-thumbs/
+*.zip
+.browser-profile/
+edge-debug-profile/
+/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
